@@ -47,6 +47,12 @@ Every alert runs on a 5-minute schedule. The searches are in the `detections` se
 **6. Discovery burst:** four different discovery tools run by one user in five minutes.
 ![Discovery alert results](screenshots/d6-discovery-alert-results.png)
 
+## Incident reports
+
+- [Password guessing](reports/incident-report-1-password-guessing.md)
+- [Encoded PowerShell](reports/incident-report-2-encoded-powershell.md)
+
+
 ## Dashboard
 
 Three panels: failed logons over time, top processes started and Sysmon events by type.
